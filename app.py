@@ -6,7 +6,7 @@ import io
 import os
 
 # Configuração da página
-st.set_page_config(page_title="Gerador de Relatório Veicular - 4 Fotos", layout="wide")
+st.set_page_config(page_title="Gerador de Relatório Veicular - AM ", layout="wide")
 
 def generate_report(data, photos_dict):
     doc = Document()
